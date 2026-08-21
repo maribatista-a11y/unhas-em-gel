@@ -6,30 +6,59 @@
   <title>Blog Unhas em Gel</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>💅 Studio Gel & Brilho</h1>
-    <p>Dicas e inspirações sobre unhas em gel</p>
+  <header class="header">
+    <div>
+      <h1>💅 Studio Gel & Brilho</h1>
+      <p>Dicas e inspirações sobre unhas em gel</p>
+    </div>
+
+    <button id="themeBtn" class="theme-btn">
+      🌙 Modo escuro
+    </button>
   </header>
 
-  <article class="post">
-    <img src="Gemini_Generated_Image_zgx8iwzgx8iwzgx8.png" alt="Estúdio de nails designers">
-    <h2 class="post-title">Tendências de Unhas em Gel para a Estação</h2>
-    <p class="post-content">
-      As unhas em gel continuam sendo as queridinhas pelo brilho intenso e alta durabilidade.
-      Nesta temporada, os tons pastéis combinados com detalhes em folha de ouro e a clássica
-      francesinha repaginada estão dominando os salões!
-    </p>
+  <main>
+    <article class="post">
 
-    <div class="like-section">
-      <button class="like-btn" id="likeBtn">
-        ❤️ Curtir
-      </button>
-      <span class="like-count" id="likeCount">12 curtidas</span>
-    </div>
-  </article>
+      <img
+        src="Gemini_Generated_Image_zgx8iwzgx8iwzgx8.png"
+        alt="Estúdio de nails designers"
+        class="post-image"
+      >
+
+      <div class="post-body">
+
+        <h2 class="post-title">
+          Tendências de Unhas em Gel para a Estação
+        </h2>
+
+        <p class="post-content">
+          As unhas em gel continuam sendo as queridinhas pelo brilho intenso
+          e alta durabilidade. Nesta temporada, os tons pastéis combinados
+          com detalhes em folha de ouro e a clássica francesinha repaginada
+          estão dominando os salões!
+        </p>
+
+        <div class="like-section">
+
+          <button class="like-btn" id="likeBtn">
+            ❤️ Curtir
+          </button>
+
+          <span class="like-count" id="likeCount">
+            12 curtidas
+          </span>
+
+        </div>
+
+      </div>
+    </article>
+  </main>
 
   <script src="script.js"></script>
+
 </body>
 </html>
