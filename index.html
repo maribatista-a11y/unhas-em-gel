@@ -2,25 +2,41 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+
+  <!-- Informa ao navegador que o site suporta os dois temas -->
+  <meta name="color-scheme" content="light dark">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog Unhas em Gel</title>
+
+  <title>Studio Gel & Brilho</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
   <header class="header">
-    <div>
+
+    <div class="header-content">
       <h1>💅 Studio Gel & Brilho</h1>
       <p>Dicas e inspirações sobre unhas em gel</p>
     </div>
 
-    <button id="themeBtn" class="theme-btn">
+    <!-- BOTÃO DO MODO ESCURO -->
+    <button
+      id="themeBtn"
+      class="theme-btn"
+      type="button"
+      aria-label="Ativar modo escuro"
+    >
       🌙 Modo escuro
     </button>
+
   </header>
 
+
   <main>
+
     <article class="post">
 
       <img
@@ -29,34 +45,45 @@
         class="post-image"
       >
 
-      <div class="post-body">
+      <div class="post-content">
 
         <h2 class="post-title">
           Tendências de Unhas em Gel para a Estação
         </h2>
 
-        <p class="post-content">
+        <p>
           As unhas em gel continuam sendo as queridinhas pelo brilho intenso
           e alta durabilidade. Nesta temporada, os tons pastéis combinados
           com detalhes em folha de ouro e a clássica francesinha repaginada
           estão dominando os salões!
         </p>
 
+
         <div class="like-section">
 
-          <button class="like-btn" id="likeBtn">
+          <button
+            class="like-btn"
+            id="likeBtn"
+            type="button"
+          >
             ❤️ Curtir
           </button>
 
-          <span class="like-count" id="likeCount">
+          <span
+            class="like-count"
+            id="likeCount"
+          >
             12 curtidas
           </span>
 
         </div>
 
       </div>
+
     </article>
+
   </main>
+
 
   <script src="script.js"></script>
 
